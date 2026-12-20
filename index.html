@@ -1,0 +1,691 @@
+<!doctype html>
+<html lang="en" data-theme="terminal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrew Teterin — Technical Program Manager · CV</title>
+<meta name="description" id="metaDesc" content="Technical Program / Delivery Manager — 20+ years in IT, 12+ years leading FinTech & Enterprise programs. 6 teams, 60+ engineers, budgets up to $5.5M.">
+<meta name="theme-color" id="metaTheme" content="#0a0f0c">
+<meta property="og:title" content="Andrew Teterin — Technical Program Manager">
+<meta property="og:description" content="20+ years in IT · 12+ years leading FinTech & Enterprise programs · 6 teams, 60+ engineers · budgets up to $5.5M">
+<meta property="og:type" content="profile">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0f0c'/%3E%3Cpath d='M14 20l12 12-12 12' stroke='%2341e08b' stroke-width='6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M34 44h16' stroke='%2341e08b' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+(function(){try{var t=localStorage.getItem('cv-theme');if(t==='terminal'||t==='dark'||t==='light')document.documentElement.dataset.theme=t;var l=localStorage.getItem('cv-lang');if(l==='ru'||l==='en'){document.documentElement.dataset.lang=l;document.documentElement.lang=l;}}catch(e){}})();
+</script>
+<style>
+/* ============ THEMES ============ */
+html[data-theme="terminal"]{
+  color-scheme:dark;
+  --bg:#0a0f0c; --bg-elev:#0f1512; --bg-inset:#0c110e;
+  --text:#d9e4dc; --muted:#8ba295; --faint:#5f7368;
+  --accent:#41e08b; --accent-soft:rgba(65,224,139,.12);
+  --accent-2:#ffb454; --accent-3:#59c2ff; --ok:#41e08b; --danger:#ff5f56;
+  --border:#1c2b22; --border-strong:#2c4434;
+  --header-bg:rgba(10,15,12,.85); --header-shadow:0 8px 28px rgba(0,0,0,.45);
+  --font-body:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --font-head:var(--font-body); --font-mono:var(--font-body);
+  --fs:14px; --h1:clamp(1.45rem,4.2vw,2.1rem);
+  --pill-r:5px; --card-r:8px; --btn-r:7px; --li:"›";
+  --bg-fx:radial-gradient(900px 480px at 85% -10%,rgba(65,224,139,.08),transparent 60%),radial-gradient(700px 420px at -10% 30%,rgba(89,194,255,.05),transparent 60%);
+  --grain:.05; --sel-bg:#41e08b; --sel-fg:#06130b;
+  --lift:0 0 16px rgba(65,224,139,.18);
+  --scroll-thumb:#24382c; --scroll-hover:#41e08b;
+}
+html[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0e131b; --bg-elev:#141b26; --bg-inset:#101722;
+  --text:#e7edf5; --muted:#98a6ba; --faint:#5d6b80;
+  --accent:#6ba7ff; --accent-soft:rgba(107,167,255,.13);
+  --accent-2:#f2b64c; --accent-3:#43d69a; --ok:#43d69a; --danger:#ff6b6b;
+  --border:#223042; --border-strong:#31445e;
+  --header-bg:rgba(14,19,27,.85); --header-shadow:0 8px 28px rgba(0,0,0,.4);
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-head:var(--font-body); --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --fs:15.5px; --h1:clamp(1.7rem,4.6vw,2.6rem);
+  --pill-r:999px; --card-r:14px; --btn-r:10px; --li:"•";
+  --bg-fx:radial-gradient(1000px 520px at 80% -12%,rgba(107,167,255,.10),transparent 60%),radial-gradient(800px 460px at -15% 25%,rgba(242,182,76,.06),transparent 60%),radial-gradient(700px 500px at 50% 110%,rgba(67,214,154,.05),transparent 60%);
+  --grain:.04; --sel-bg:#6ba7ff; --sel-fg:#0a1220;
+  --lift:0 8px 20px rgba(0,0,0,.35);
+  --scroll-thumb:#2b3a50; --scroll-hover:#6ba7ff;
+}
+html[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f6f5f1; --bg-elev:#ffffff; --bg-inset:#efede8;
+  --text:#1b2430; --muted:#5a6675; --faint:#8b95a3;
+  --accent:#1a56db; --accent-soft:rgba(26,86,219,.09);
+  --accent-2:#9c6d0e; --accent-3:#0d7a55; --ok:#0d7a55; --danger:#c43d3d;
+  --border:#e2dfd8; --border-strong:#c9c5bb;
+  --header-bg:rgba(246,245,241,.88); --header-shadow:0 8px 24px rgba(27,36,48,.08);
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-head:var(--font-body); --font-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --fs:15.5px; --h1:clamp(1.7rem,4.6vw,2.6rem);
+  --pill-r:999px; --card-r:14px; --btn-r:10px; --li:"•";
+  --bg-fx:linear-gradient(180deg,#fbfaf7,rgba(251,250,247,0) 340px),radial-gradient(900px 420px at 85% -10%,rgba(26,86,219,.05),transparent 60%);
+  --grain:.035; --sel-bg:#1a56db; --sel-fg:#ffffff;
+  --lift:0 8px 18px rgba(27,36,48,.10);
+  --scroll-thumb:#d4d0c6; --scroll-hover:#1a56db;
+}
+/* ============ BASE ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);font-size:var(--fs);line-height:1.6;color:var(--text);background:var(--bg);min-height:100vh;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;transition:background-color .35s,color .35s}
+body::before{content:"";position:fixed;inset:0;background:var(--bg-fx);pointer-events:none;z-index:0}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:80;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E")}
+main,footer{position:relative;z-index:1}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+ul{list-style:none}
+::selection{background:var(--sel-bg);color:var(--sel-fg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+*{scrollbar-width:thin;scrollbar-color:var(--scroll-thumb) var(--bg)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--scroll-thumb);border-radius:8px;border:2px solid var(--bg)}
+::-webkit-scrollbar-thumb:hover{background:var(--scroll-hover)}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.ic{width:16px;height:16px;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* ============ PROGRESS + HEADER ============ */
+.progress{position:fixed;top:0;left:0;right:0;height:2px;z-index:90;background:linear-gradient(90deg,var(--accent),var(--accent-2));transform:scaleX(0);transform-origin:0 50%}
+.site-header{position:sticky;top:0;z-index:50;background:var(--header-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border);transition:background-color .35s,border-color .35s,box-shadow .3s}
+.site-header.scrolled{box-shadow:var(--header-shadow)}
+.header-in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.dots{display:none;gap:6px;margin-right:2px}
+.dots i{width:10px;height:10px;border-radius:50%;display:block}
+.dots i:nth-child(1){background:#ff5f56}.dots i:nth-child(2){background:#ffbd2e}.dots i:nth-child(3){background:#27c93f}
+html[data-theme="terminal"] .dots{display:flex}
+.brand-mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--border-strong);border-radius:var(--btn-r);background:var(--bg-elev);color:var(--accent);font:700 13px var(--font-mono)}
+.m-cli{display:none}
+html[data-theme="terminal"] .m-cli{display:inline}
+html[data-theme="terminal"] .m-at{display:none}
+.brand-path{display:none;font:500 13px var(--font-mono);color:var(--muted);white-space:nowrap}
+.brand-path b{color:var(--ok);font-weight:600}
+html[data-theme="terminal"] .brand-path{display:inline}
+html[data-theme="terminal"] .brand-name{display:none}
+.brand-name{font:600 14px var(--font-head);white-space:nowrap}
+.nav{display:flex;gap:14px;margin-left:6px}
+.nav a{position:relative;font:500 12.5px var(--font-mono);letter-spacing:.02em;color:var(--muted);padding:6px 1px;transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--accent);transition:right .25s}
+.nav a:hover{color:var(--text)}
+.nav a.on{color:var(--accent)}
+.nav a.on::after,.nav a:hover::after{right:0}
+.controls{margin-left:auto;display:flex;align-items:center;gap:10px}
+.seg{display:flex;gap:3px;padding:3px;background:var(--bg-elev);border:1px solid var(--border);border-radius:var(--btn-r);transition:background-color .3s,border-color .3s}
+.seg button{border:0;background:transparent;color:var(--muted);width:32px;height:30px;display:grid;place-items:center;border-radius:calc(var(--btn-r) - 3px);cursor:pointer;transition:background-color .2s,color .2s}
+.seg button:hover{color:var(--text)}
+.seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
+.seg.lang button{width:auto;padding:0 10px;font:700 12px var(--font-mono);letter-spacing:.03em}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--bg-elev);color:var(--text);padding:7px 10px;border-radius:var(--btn-r);font:600 12.5px var(--font-mono);cursor:pointer;transition:border-color .2s,color .2s,background-color .3s}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+/* ============ HERO ============ */
+.hero{padding-top:46px}
+.hero>*{animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
+.hero>*:nth-child(2){animation-delay:.08s}
+.hero>*:nth-child(3){animation-delay:.16s}
+.hero>*:nth-child(4){animation-delay:.24s}
+.hero-name{font-family:var(--font-head);font-size:var(--h1);font-weight:800;letter-spacing:-.01em;line-height:1.15}
+html[data-theme="terminal"] .hero-name{color:var(--accent);text-shadow:0 0 18px rgba(65,224,139,.3);font-weight:700}
+.cursor{display:none;width:.55em;height:1em;background:var(--accent);margin-left:8px;vertical-align:-.12em;animation:blink 1.1s steps(1) infinite}
+html[data-theme="terminal"] .cursor{display:inline-block}
+.hero-roles{margin-top:10px;font:600 .95rem var(--font-mono);color:var(--muted);line-height:1.7}
+.hero-roles .sep{color:var(--accent-2);margin:0 10px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 11px;border:1px solid var(--border);border-radius:var(--pill-r);background:var(--bg-elev);font:500 12.5px var(--font-mono);color:var(--muted);transition:background-color .3s,border-color .3s,color .3s}
+.chip .ic{width:14px;height:14px;color:var(--accent)}
+.contacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.contact-wrap{display:inline-flex;gap:6px}
+.contact{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--border-strong);border-radius:var(--pill-r);background:var(--bg-elev);color:var(--text);font:600 13px var(--font-mono);transition:border-color .2s,color .2s,transform .18s,box-shadow .25s,background-color .3s}
+.contact .ic{width:15px;height:15px;color:var(--accent)}
+.contact:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);box-shadow:var(--lift)}
+.copy{width:36px;display:grid;place-items:center;border:1px solid var(--border-strong);border-radius:var(--pill-r);background:var(--bg-elev);color:var(--muted);cursor:pointer;transition:border-color .2s,color .2s,background-color .3s}
+.copy:hover{border-color:var(--accent);color:var(--accent)}
+.copy.ok{border-color:var(--ok);color:var(--ok)}
+/* ============ SECTIONS ============ */
+.sec,#top{scroll-margin-top:96px}
+.sec{margin-top:56px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:18px}
+.sec-head::after{content:"";flex:1;height:1px;background:var(--border);align-self:center}
+.sec-idx{font:600 12px var(--font-mono);color:var(--accent-2)}
+.sec h2{font-family:var(--font-head);font-size:1.02rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+html[data-theme="terminal"] .sec h2{font-size:.95rem}
+html[data-theme="terminal"] .sec h2::before{content:"❯ ";color:var(--accent)}
+.summary{max-width:72ch;line-height:1.7}
+.target{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:12px 16px;background:var(--accent-soft);border-left:3px solid var(--accent);border-radius:var(--card-r);font-weight:600;font-size:.95rem;line-height:1.55}
+.target .ic{color:var(--accent);margin-top:3px}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:10px;margin-top:20px}
+.metric{padding:14px 16px;border:1px solid var(--border);border-radius:var(--card-r);background:var(--bg-elev);transition:border-color .2s,transform .18s,background-color .3s}
+.metric:hover{border-color:var(--border-strong);transform:translateY(-2px)}
+.metric-v{font:700 1.35rem var(--font-mono);color:var(--mc,var(--accent));line-height:1.2}
+.metric-l{margin-top:5px;font-size:12px;color:var(--muted);line-height:1.4}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{padding:7px 13px;border:1px solid var(--border);border-radius:var(--pill-r);background:var(--bg-elev);font:500 13px var(--font-body);color:var(--text);transition:border-color .2s,color .2s,background-color .2s,transform .18s}
+html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
+.pill:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft);transform:translateY(-1px)}
+/* ============ EXPERIENCE ============ */
+.jobs{position:relative;padding-left:26px}
+.jobs::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--border))}
+.card{border:1px solid var(--border);border-radius:var(--card-r);background:var(--bg-elev);box-shadow:none;transition:background-color .3s,border-color .3s}
+.job{position:relative;padding:18px 20px;margin-bottom:14px}
+.job::before{content:"";position:absolute;left:-24px;top:24px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.job.current::before{background:var(--ok);border-color:var(--ok);animation:pulse 2.2s ease-out infinite}
+.job-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap}
+.job-co{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.job-co h3{font-family:var(--font-head);font-size:1.06rem;font-weight:700}
+.badge{display:inline-flex;align-items:center;padding:3px 9px;border-radius:var(--pill-r);font:600 11px var(--font-mono);color:var(--ok);background:rgba(67,214,154,.12);border:1px solid rgba(67,214,154,.35)}
+.job-when{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.when{font:500 12px var(--font-mono);color:var(--muted)}
+.where{display:inline-flex;align-items:center;gap:5px;font:500 12px var(--font-mono);color:var(--faint)}
+.where .ic{width:12px;height:12px}
+.job-role{margin-top:6px;font-weight:600;font-size:.95rem;color:var(--accent)}
+.job-desc{margin-top:5px;font-size:13.5px;font-style:italic;color:var(--muted)}
+.bullets{margin-top:10px;display:grid;gap:7px}
+.bullets li{position:relative;padding-left:20px;font-size:.94rem;line-height:1.55}
+.bullets li::before{content:var(--li);position:absolute;left:2px;color:var(--accent);font-weight:700}
+.early{margin-top:18px;padding:16px 20px}
+.early-title{font:600 13px var(--font-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:4px}
+.early-row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--border)}
+.early-row:first-of-type{border-top:0}
+.early-years{font:500 12px var(--font-mono);color:var(--faint);padding-top:3px}
+.early-row strong{font-weight:700}
+.early-row p{margin-top:4px;font-size:13.5px;color:var(--muted);line-height:1.55}
+/* ============ TRADING / EDU ============ */
+.trade-card{padding:18px 20px;border-left:3px solid var(--accent-3)}
+.trade-head{display:flex;align-items:center;gap:8px;margin-bottom:4px;color:var(--accent-3);font:600 12px var(--font-mono);text-transform:uppercase;letter-spacing:.05em}
+.stack{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.stack-l{font:500 12px var(--font-mono);color:var(--faint)}
+.tag{padding:5px 11px;border:1px solid var(--border);border-radius:var(--pill-r);background:var(--bg-inset);font:600 12px var(--font-mono);color:var(--accent-3)}
+.duo{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}
+.info-card{padding:18px 20px}
+.card-title{display:flex;align-items:center;gap:8px;font:600 12px var(--font-mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin-bottom:12px}
+.card-title .ic{color:var(--accent)}
+.edu-school{font-weight:700;font-size:.95rem;line-height:1.5}
+.edu-branch{margin-top:4px;font-size:13.5px;color:var(--muted)}
+.edu-period{display:flex;align-items:center;gap:7px;margin-top:12px;font:500 12px var(--font-mono);color:var(--faint)}
+.edu-period .ic{width:14px;height:14px}
+.lang-row{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-top:1px solid var(--border)}
+.lang-row:first-of-type{border-top:0;padding-top:0}
+.lang-name{font-weight:600;font-size:.94rem}
+.lang-level{font:500 12.5px var(--font-mono);color:var(--muted)}
+/* ============ FOOTER ============ */
+.site-footer{margin-top:64px;border-top:1px solid var(--border)}
+.foot-in{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding-top:20px;padding-bottom:44px}
+.foot-c{font-size:13px;color:var(--muted)}
+.foot-links{display:flex;align-items:center;gap:8px}
+.foot-links a{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--border);border-radius:var(--btn-r);background:var(--bg-elev);color:var(--muted);transition:border-color .2s,color .2s}
+.foot-links a:hover{border-color:var(--accent);color:var(--accent)}
+/* ============ MOTION ============ */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .6s cubic-bezier(.2,.7,.3,1),transform .6s cubic-bezier(.2,.7,.3,1),background-color .3s,border-color .3s;transition-delay:var(--d,0ms)}
+.reveal.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(67,214,154,.45)}70%{box-shadow:0 0 0 9px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.nojs{margin:40px 0;padding:20px;border:1px solid var(--border);border-radius:var(--card-r);background:var(--bg-elev)}
+.nojs a{color:var(--accent);text-decoration:underline}
+/* ============ RESPONSIVE ============ */
+@media(max-width:920px){.nav{display:none}}
+@media(max-width:700px){.duo{grid-template-columns:1fr}.early-row{grid-template-columns:86px 1fr}}
+@media(max-width:620px){
+  .brand-name,.brand-path,.dots{display:none!important}
+  .wrap{padding:0 16px}
+  .hero{padding-top:32px}
+  .job{padding:16px}
+  .job-when{align-items:flex-start}
+  .sec{margin-top:44px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+/* ============ PRINT ============ */
+@media print{
+  html[data-theme]{--bg:#fff;--bg-elev:#fff;--bg-inset:#fff;--text:#111;--muted:#333;--faint:#555;--accent:#1a4fd6;--accent-2:#8a5f0a;--accent-3:#0d6b4c;--ok:#0d6b4c;--border:#bbb;--border-strong:#999;--header-bg:#fff;--grain:0;--li:"•";--fs:12px;--font-body:"Inter",system-ui,sans-serif;--font-head:var(--font-body);--pill-r:4px;--card-r:6px}
+  body::before,body::after,.progress,.controls,.nav,.cursor,.copy,.top-btn,.foot-links a,.dots{display:none!important}
+  .site-header{position:static;border:none;backdrop-filter:none;box-shadow:none}
+  .brand-path,.m-cli{display:none!important}
+  .brand-name,.m-at{display:inline!important}
+  .hero{padding-top:8px}
+  .hero>*{animation:none}
+  .sec{margin-top:22px}
+  .reveal{opacity:1!important;transform:none!important}
+  .job,.card,.metric,.early-row{break-inside:avoid}
+  .job.current::before{animation:none}
+  a{color:inherit}
+  .wrap{max-width:100%}
+  .hero-name{font-size:20pt;color:#111!important;text-shadow:none!important}
+  @page{margin:12mm}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-in">
+    <a class="brand" href="#top">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-mark" aria-hidden="true"><span class="m-cli">&gt;_</span><span class="m-at">AT</span></span>
+      <span class="brand-path" aria-hidden="true"><b>andrew@teterin</b>:~/cv$</span>
+      <span class="brand-name" id="brandName">Andrew Teterin</span>
+    </a>
+    <nav class="nav" aria-label="Sections" data-i18n-aria="sectionsNav">
+      <a href="#summary" data-i18n="nav.summary">Summary</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#trading" data-i18n="nav.trading">Trading</a>
+      <a href="#education" data-i18n="nav.education">Education</a>
+    </nav>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Color theme" data-i18n-aria="themeGroup">
+        <button type="button" data-set-theme="terminal" aria-pressed="true" title="Terminal theme" aria-label="Terminal theme" data-i18n-title="themeT.terminal" data-i18n-aria="themeT.terminal"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></button>
+        <button type="button" data-set-theme="dark" aria-pressed="false" title="Dark theme" aria-label="Dark theme" data-i18n-title="themeT.dark" data-i18n-aria="themeT.dark"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
+        <button type="button" data-set-theme="light" aria-pressed="false" title="Light theme" aria-label="Light theme" data-i18n-title="themeT.light" data-i18n-aria="themeT.light"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button>
+      </div>
+      <div class="seg lang" role="group" aria-label="Language" data-i18n-aria="langGroup">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+      </div>
+      <button type="button" class="btn" id="printBtn" title="Print or save as PDF" aria-label="Print or save as PDF" data-i18n-title="printT" data-i18n-aria="printT"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <noscript>
+    <div class="nojs">
+      <p><strong>Andrew Teterin / Андрей Тетерин</strong> — Technical Program Manager · IT Delivery Manager</p>
+      <p style="margin-top:8px">Enable JavaScript for the interactive version / Включите JavaScript для интерактивной версии.</p>
+      <p style="margin-top:8px"><a href="mailto:ateterin.work@gmail.com">ateterin.work@gmail.com</a> · <a href="https://t.me/TeterinAndrey">@TeterinAndrey</a> · <a href="https://www.linkedin.com/in/andrew-teterin-tpm">LinkedIn</a></p>
+    </div>
+  </noscript>
+</main>
+
+<footer class="site-footer" id="siteFooter"></footer>
+<div class="sr" aria-live="polite" id="live"></div>
+
+<script>
+"use strict";
+/* ---------- icons ---------- */
+const svg = p => '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>';
+const I = {
+  pin: svg('<path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>'),
+  briefcase: svg('<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>'),
+  globe: svg('<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>'),
+  file: svg('<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>'),
+  clock: svg('<circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>'),
+  mail: svg('<rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/>'),
+  phone: svg('<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>'),
+  send: svg('<line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>'),
+  chat: svg('<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>'),
+  linkedin: svg('<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4V9h4v1.5A6 6 0 0 1 16 8z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>'),
+  copy: svg('<rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>'),
+  check: svg('<polyline points="20 6 9 17 4 12"/>'),
+  target: svg('<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>'),
+  up: svg('<line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/>'),
+  cal: svg('<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>'),
+  cap: svg('<path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v5"/>'),
+  trend: svg('<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>')
+};
+/* ---------- contacts (language-neutral values) ---------- */
+const CONTACTS = [
+  {key:'email',    icon:'mail',     href:'mailto:ateterin.work@gmail.com',                 text:'ateterin.work@gmail.com', ext:false},
+  {key:'phone',    icon:'phone',    href:'tel:+79002033011',                               text:'+7 (900) 203-30-11',      ext:false},
+  {key:'telegram', icon:'send',     href:'https://t.me/TeterinAndrey',                     text:'@TeterinAndrey',          ext:true},
+  {key:'whatsapp', icon:'chat',     href:'https://wa.me/79002033011',                      text:'+7 900 203 30 11',        ext:true},
+  {key:'linkedin', icon:'linkedin', href:'https://www.linkedin.com/in/andrew-teterin-tpm', text:'in/andrew-teterin-tpm',   ext:true}
+];
+/* ---------- UI chrome strings ---------- */
+const UI = {
+  en:{nav:{summary:"Summary",skills:"Skills",experience:"Experience",trading:"Trading",education:"Education"},
+      present:"Present",copy:"Copy email",copied:"Email copied",printT:"Print or save as PDF",
+      themeT:{terminal:"Terminal theme",dark:"Dark theme",light:"Light theme"},
+      themeGroup:"Color theme",langGroup:"Language",sectionsNav:"Sections",top:"Back to top",stack:"Stack"},
+  ru:{nav:{summary:"Профиль",skills:"Навыки",experience:"Опыт",trading:"Трейдинг",education:"Образование"},
+      present:"н. время",copy:"Скопировать email",copied:"Email скопирован",printT:"Распечатать или сохранить в PDF",
+      themeT:{terminal:"Тема Terminal",dark:"Тёмная тема",light:"Светлая тема"},
+      themeGroup:"Цветовая тема",langGroup:"Язык",sectionsNav:"Разделы",top:"Наверх",stack:"Стек"}
+};
+/* ---------- CV content: EN (verbatim from CV) ---------- */
+const EN = {
+  docTitle:"Andrew Teterin — Technical Program Manager · CV",
+  name:"Andrew Teterin",
+  roles:["Technical Program Manager","IT Delivery Manager","Senior IT Project Manager"],
+  meta:[
+    {icon:"pin",text:"Moscow, Russia"},
+    {icon:"briefcase",text:"Remote · Hybrid · Relocation to Dubai / Abu Dhabi"},
+    {icon:"globe",text:"Nationality: Russian"},
+    {icon:"file",text:"Visa: employer sponsorship required"},
+    {icon:"clock",text:"Notice period: 1 month"}
+  ],
+  contactLabels:{email:"Email",phone:"Phone",telegram:"Telegram",whatsapp:"WhatsApp",linkedin:"LinkedIn"},
+  sections:{summary:"Summary",skills:"Core Competencies",experience:"Experience",trading:"Domain: Trading & Market Infrastructure",education:"Education",languages:"Languages"},
+  summary:"Technical Program / Delivery Manager with 20+ years in IT and 12+ years leading complex programs in FinTech and Enterprise. Own end-to-end delivery of digital banking products at Alfa-Bank (top-4 private bank in Russia): 6 teams, 3 streams, 60+ engineers. DevOps engineering background; hands-on MLOps delivery. Managed budgets up to ~USD 5.5M across Fixed Price and T&M models. Raised quarterly delivery predictability to ~85–90%. Domain depth in payments, trading infrastructure and exchange APIs (active algorithmic trader since 2022).",
+  target:"Looking for TPM / Delivery roles in UAE — FinTech, banking or digital assets.",
+  metrics:[
+    {v:"20+",l:"years in IT"},{v:"12+",l:"years leading programs"},
+    {v:"6",l:"teams · 3 streams"},{v:"60+",l:"engineers"},
+    {v:"$5.5M",l:"budgets managed · up to"},{v:"85–90%",l:"delivery predictability"}
+  ],
+  skills:[
+    "Program & portfolio management","Cross-team dependency management",
+    "Customer journey master plan & roadmapping","SDLC, CI/CD, release management",
+    "Agile / Scrum / Kanban / hybrid waterfall","Stakeholder management (C-level)",
+    "Risk & change management","Delivery metrics: predictability, flow, quality",
+    "MLOps lifecycle (train – validate – deploy – monitor – retrain)",
+    "Presales, estimation, Fixed Price & T&M","Vendor management",
+    "DevOps literacy: Linux, Docker, networking, infrastructure cost awareness"
+  ],
+  jobs:[
+    {company:"Alfa-Bank",role:"IT Delivery Manager / Head of Projects",period:"October 2023 — Present",location:"Moscow",current:true,
+     desc:"Top-4 private bank in Russia, leader in digital banking.",
+     bullets:[
+      "Own end-to-end delivery of digital banking products: 6 teams, 3 streams, 60+ IT specialists; backlogs, customer journey master plan, prioritization, timelines, quality.",
+      "Raised predictability of quarterly commitments to ~85–90%; sharply reduced escalations through a unified master plan, transparent reporting and predictable releases.",
+      "Cut cross-team downtime via dependency management and unified rules of engagement.",
+      "Delivered multiple ML-powered features into the customer journey; adapted hybrid Scrum / Kanban / waterfall to project context.",
+      "Manage business and C-level stakeholders: roadmaps, operational reporting, plan defense."
+     ]},
+    {company:"EPAM Systems",role:"IT Delivery Manager / Head of Project Portfolio",period:"December 2021 — October 2023",location:"Moscow",
+     desc:"Global software engineering and consulting company. Portfolios: Gazprom Neft, Gazprombank.",
+     bullets:[
+      "Ran full delivery cycle: presales, estimation, team build-up (15+ engineers incl. data/ML), execution, handover to support; scope, budget and profitability under Fixed Price and T&M contracts.",
+      "Reduced ML time-to-production from months to weeks by unifying MLOps pipelines (training – validation – deployment, data/model versioning, CI/CD for ML services, data-drift and quality monitoring).",
+      "Delivered key projects on time and within budget, securing client contract renewals; established a repeatable ML delivery process across the portfolio.",
+      "Led distributed teams: performance management, motivation, team-lead development."
+     ]},
+    {company:"HipLabs",role:"Lead Project Manager / PMO / IT Business Partner",period:"April 2020 — December 2021",location:"Yekaterinburg",
+     desc:"Product and custom software development (FinTech, FoodTech, Retail).",
+     bullets:[
+      "Built a single intake, estimation and prioritization process for all IT requests; managed portfolio scope, cost, profitability and resource allocation.",
+      "Hired and developed a team of project managers; ran steering committees and key client reviews.",
+      "Moved ML features from one-off experiments into the regular release cycle (retraining, quality monitoring, rollback)."
+     ]},
+    {company:"SiteSoft",role:"Project Development Manager",period:"April 2016 — April 2020",location:"Moscow",
+     desc:"Custom web development: large-scale government and commercial projects.",
+     bullets:[
+      "Delivered full-cycle web programs for large public-sector and enterprise clients (incl. Rosneft) in highly regulated, multi-approval environments.",
+      "Owned requirements and change management, tender bids and commercial proposals; mentored junior and middle PMs."
+     ]}
+  ],
+  earlier:{title:"Earlier career (2006–2016)",items:[
+    {period:"2015 — 2016",company:"Artsofte",role:"Project Development Manager",text:"Banking clients — first FinTech exposure · Yekaterinburg"},
+    {period:"2013 — 2015",company:"Tsifra+",role:"Technical Product Manager",text:"Utility billing, service desk, telemetry products; team of 10; product economics ownership."},
+    {period:"2010 — 2013",company:"Tsifra+",role:"DevOps Tech Lead / DevOps Engineer",text:"Linux, Cisco, network services, infrastructure design and automation."},
+    {period:"2006 — 2010",company:"Independent IT Consultant",role:"",text:"End-to-end IT for 6 SMB clients; full accountability for availability and TCO."}
+  ]},
+  trading:{bullets:[
+    "Active investor: crypto markets since 2017; Moscow Exchange since 2021 (equities, futures, bonds).",
+    "Design and deploy trading bots since 2022: broker/exchange APIs, market-data pipelines, strategy backtesting, risk management (Python, DuckDB, Docker)."
+  ],stack:["Python","DuckDB","Docker"]},
+  education:{school:"Novouralsk Technological Institute — branch of National Research Nuclear University “MEPhI”",place:"Novouralsk, Russia",period:"September 2002 — June 2006"},
+  languages:[{name:"Russian",level:"Native"},{name:"English",level:"B1 (Intermediate)"}],
+  footer:"© 2026 Andrew Teterin · Moscow, Russia"
+};
+/* ---------- CV content: RU (faithful translation) ---------- */
+const RU = {
+  docTitle:"Андрей Тетерин — Technical Program Manager · Резюме",
+  name:"Андрей Тетерин",
+  roles:["Technical Program Manager","IT Delivery Manager","Senior IT Project Manager"],
+  meta:[
+    {icon:"pin",text:"Москва, Россия"},
+    {icon:"briefcase",text:"Удалённо · Гибрид · Релокация: Дубай / Абу-Даби"},
+    {icon:"globe",text:"Гражданство: РФ"},
+    {icon:"file",text:"Виза: требуется спонсорство работодателя"},
+    {icon:"clock",text:"Готовность к выходу: через 1 месяц"}
+  ],
+  contactLabels:{email:"Email",phone:"Телефон",telegram:"Telegram",whatsapp:"WhatsApp",linkedin:"LinkedIn"},
+  sections:{summary:"Профиль",skills:"Ключевые компетенции",experience:"Опыт работы",trading:"Домен: трейдинг и рыночная инфраструктура",education:"Образование",languages:"Языки"},
+  summary:"Technical Program / Delivery Manager с опытом 20+ лет в ИТ и 12+ лет руководства комплексными программами в FinTech и enterprise. Отвечаю за сквозную поставку продуктов цифрового банкинга в Альфа-Банке (топ-4 частных банков России): 6 команд, 3 потока, 60+ инженеров. Инженерный бэкграунд в DevOps; практический опыт поставки MLOps. Управлял бюджетами до ~5,5 млн долларов США по моделям Fixed Price и T&M. Повысил предсказуемость квартальной поставки до ~85–90%. Глубокая доменная экспертиза в платежах, торговой инфраструктуре и биржевых API (активный алготрейдер с 2022 года).",
+  target:"Ищу роли TPM / Delivery в ОАЭ — FinTech, банки или цифровые активы.",
+  metrics:[
+    {v:"20+",l:"лет в ИТ"},{v:"12+",l:"лет руководства программами"},
+    {v:"6",l:"команд · 3 потока"},{v:"60+",l:"ИТ-специалистов"},
+    {v:"$5,5 млн",l:"управление бюджетами · до"},{v:"85–90%",l:"предсказуемость поставки"}
+  ],
+  skills:[
+    "Управление программами и портфелем проектов","Управление межкомандными зависимостями",
+    "Мастер-план customer journey и дорожные карты","SDLC, CI/CD, управление релизами",
+    "Agile / Scrum / Kanban / гибридный waterfall","Управление стейкхолдерами (C-level)",
+    "Управление рисками и изменениями","Метрики поставки: предсказуемость, поток, качество",
+    "Жизненный цикл MLOps: обучение — валидация — деплой — мониторинг — переобучение",
+    "Пресейл, оценка, Fixed Price и T&M","Управление вендорами",
+    "DevOps-грамотность: Linux, Docker, сети, понимание стоимости инфраструктуры"
+  ],
+  jobs:[
+    {company:"Альфа-Банк",role:"IT Delivery Manager / Руководитель проектов",period:"октябрь 2023 — настоящее время",location:"Москва",current:true,
+     desc:"Топ-4 частных банков России, лидер цифрового банкинга.",
+     bullets:[
+      "Отвечаю за сквозную поставку продуктов цифрового банкинга: 6 команд, 3 потока, 60+ ИТ-специалистов; бэклоги, мастер-план customer journey, приоритизация, сроки, качество.",
+      "Повысил предсказуемость выполнения квартальных обязательств до ~85–90%; резко сократил эскалации за счёт единого мастер-плана, прозрачной отчётности и предсказуемых релизов.",
+      "Сократил межкомандные простои за счёт управления зависимостями и единых правил взаимодействия.",
+      "Доставил ряд ML-фич в customer journey; адаптировал гибридный Scrum / Kanban / waterfall под контекст проекта.",
+      "Управляю бизнес- и C-level стейкхолдерами: дорожные карты, операционная отчётность, защита планов."
+     ]},
+    {company:"EPAM Systems",role:"IT Delivery Manager / Руководитель портфеля проектов",period:"декабрь 2021 — октябрь 2023",location:"Москва",
+     desc:"Глобальная компания по разработке ПО и консалтингу. Портфели: «Газпром нефть», Газпромбанк.",
+     bullets:[
+      "Вёл полный цикл поставки: пресейл, оценка, формирование команды (15+ инженеров, включая data/ML), исполнение, передача в поддержку; объём, бюджет и рентабельность по контрактам Fixed Price и T&M.",
+      "Сократил time-to-production для ML с месяцев до недель за счёт унификации MLOps-пайплайнов (обучение — валидация — деплой, версионирование данных/моделей, CI/CD для ML-сервисов, мониторинг дрифта данных и качества).",
+      "Сдал ключевые проекты в срок и в рамках бюджета, обеспечив продление клиентских контрактов; выстроил повторяемый процесс поставки ML на уровне портфеля.",
+      "Руководил распределёнными командами: performance management, мотивация, развитие тимлидов."
+     ]},
+    {company:"HipLabs",role:"Lead Project Manager / PMO / ИТ-бизнес-партнёр",period:"апрель 2020 — декабрь 2021",location:"Екатеринбург",
+     desc:"Продуктовая и заказная разработка ПО (FinTech, FoodTech, Retail).",
+     bullets:[
+      "Выстроил единый процесс приёма, оценки и приоритизации всех ИТ-запросов; управлял объёмом портфеля, стоимостью, рентабельностью и распределением ресурсов.",
+      "Нанял и развил команду руководителей проектов; проводил управляющие комитеты и ревью с ключевыми клиентами.",
+      "Перевёл ML-фичи из разовых экспериментов в регулярный релизный цикл (переобучение, мониторинг качества, откат)."
+     ]},
+    {company:"SiteSoft",role:"Менеджер по развитию проектов",period:"апрель 2016 — апрель 2020",location:"Москва",
+     desc:"Заказная веб-разработка: крупные государственные и коммерческие проекты.",
+     bullets:[
+      "Реализовал веб-программы полного цикла для крупных государственных и корпоративных клиентов (включая «Роснефть») в жёстко регулируемой среде с многоступенчатыми согласованиями.",
+      "Отвечал за требования и управление изменениями, тендерные заявки и коммерческие предложения; был ментором junior- и middle-PM."
+     ]}
+  ],
+  earlier:{title:"Ранний опыт (2006–2016)",items:[
+    {period:"2015 — 2016",company:"Artsofte",role:"Менеджер по развитию проектов",text:"Банковские клиенты — первый опыт в FinTech · Екатеринбург"},
+    {period:"2013 — 2015",company:"Tsifra+",role:"Технический продуктовый менеджер",text:"Продукты для ЖКХ-биллинга, service desk и телеметрии; команда 10 человек; ответственность за экономику продукта."},
+    {period:"2010 — 2013",company:"Tsifra+",role:"DevOps Tech Lead / DevOps-инженер",text:"Linux, Cisco, сетевые сервисы, проектирование и автоматизация инфраструктуры."},
+    {period:"2006 — 2010",company:"Независимый ИТ-консультант",role:"",text:"ИТ под ключ для 6 клиентов из малого и среднего бизнеса; полная ответственность за доступность и TCO."}
+  ]},
+  trading:{bullets:[
+    "Активный инвестор: крипторынки с 2017 года; Московская биржа с 2021 (акции, фьючерсы, облигации).",
+    "Проектирую и запускаю торговых ботов с 2022 года: API брокеров/бирж, пайплайны рыночных данных, бэктестинг стратегий, риск-менеджмент (Python, DuckDB, Docker)."
+  ],stack:["Python","DuckDB","Docker"]},
+  education:{school:"Новоуральский технологический институт — филиал НИЯУ «МИФИ»",place:"Новоуральск, Россия",period:"сентябрь 2002 — июнь 2006"},
+  languages:[{name:"Русский",level:"родной"},{name:"Английский",level:"B1 (Intermediate)"}],
+  footer:"© 2026 Андрей Тетерин · Москва, Россия"
+};
+/* ---------- state & helpers ---------- */
+const store = {
+  get(k){try{return localStorage.getItem(k)}catch(e){return null}},
+  set(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+};
+const state = {
+  lang: store.get('cv-lang')==='ru' ? 'ru' : 'en',
+  theme: ['terminal','dark','light'].includes(store.get('cv-theme')) ? store.get('cv-theme') : 'terminal'
+};
+const RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+const THEME_COLOR = {terminal:'#0a0f0c',dark:'#0e131b',light:'#f6f5f1'};
+const MC = ['--accent','--accent','--accent-3','--accent-3','--accent-2','--ok'];
+const app = document.getElementById('app');
+const footer = document.getElementById('siteFooter');
+const header = document.getElementById('siteHeader');
+const progress = document.getElementById('progress');
+const live = document.getElementById('live');
+const metaTheme = document.getElementById('metaTheme');
+const metaDesc = document.getElementById('metaDesc');
+const brandName = document.getElementById('brandName');
+const navLinks = Array.from(document.querySelectorAll('.nav a'));
+const themeBtns = Array.from(document.querySelectorAll('[data-set-theme]'));
+const langBtns = Array.from(document.querySelectorAll('[data-set-lang]'));
+const SEC_IDS = ['summary','skills','experience','trading','education'];
+const get = (o,p) => p.split('.').reduce((a,k)=>a[k],o);
+const content = () => state.lang==='ru' ? RU : EN;
+/* ---------- render ---------- */
+function contactsHTML(c){
+  const ui = UI[state.lang];
+  return CONTACTS.map(ct=>{
+    const a = '<a class="contact" href="'+ct.href+'"'+(ct.ext?' target="_blank" rel="noopener noreferrer"':'')+' title="'+c.contactLabels[ct.key]+'">'+I[ct.icon]+'<span>'+ct.text+'</span></a>';
+    if(ct.key==='email'){
+      return '<span class="contact-wrap">'+a+'<button type="button" class="copy" data-copy="ateterin.work@gmail.com" title="'+ui.copy+'" aria-label="'+ui.copy+'">'+I.copy+'</button></span>';
+    }
+    return a;
+  }).join('');
+}
+function heroHTML(c){
+  return '<section class="hero" id="top">'
+    +'<h1 class="hero-name">'+c.name+'<span class="cursor" aria-hidden="true"></span></h1>'
+    +'<p class="hero-roles">'+c.roles.join('<span class="sep">·</span>')+'</p>'
+    +'<ul class="meta">'+c.meta.map(m=>'<li class="chip">'+I[m.icon]+'<span>'+m.text+'</span></li>').join('')+'</ul>'
+    +'<div class="contacts">'+contactsHTML(c)+'</div>'
+    +'</section>';
+}
+function secHTML(id,idx,title,body){
+  return '<section class="sec" id="'+id+'"><div class="sec-head"><span class="sec-idx">'+idx+'</span><h2>'+title+'</h2></div>'+body+'</section>';
+}
+function render(){
+  const c = content(), ui = UI[state.lang];
+  document.documentElement.lang = state.lang;
+  document.title = c.docTitle;
+  metaDesc.content = c.summary.slice(0,160);
+  brandName.textContent = c.name;
+
+  const summaryBody = '<div class="reveal"><p class="summary">'+c.summary+'</p>'
+    +'<p class="target">'+I.target+'<span>'+c.target+'</span></p></div>'
+    +'<div class="metrics reveal" style="--d:80ms">'+c.metrics.map((m,i)=>'<div class="metric" style="--mc:var('+MC[i]+')"><div class="metric-v">'+m.v+'</div><div class="metric-l">'+m.l+'</div></div>').join('')+'</div>';
+
+  const skillsBody = '<div class="skills reveal">'+c.skills.map(s=>'<span class="pill">'+s+'</span>').join('')+'</div>';
+
+  const jobsBody = '<div class="jobs">'+c.jobs.map((j,i)=>
+    '<article class="job card reveal'+(j.current?' current':'')+'" style="--d:'+Math.min(i*70,280)+'ms">'
+    +'<div class="job-top"><div class="job-co"><h3>'+j.company+'</h3>'+(j.current?'<span class="badge">'+ui.present+'</span>':'')+'</div>'
+    +'<div class="job-when"><span class="when">'+j.period+'</span><span class="where">'+I.pin+j.location+'</span></div></div>'
+    +'<p class="job-role">'+j.role+'</p><p class="job-desc">'+j.desc+'</p>'
+    +'<ul class="bullets">'+j.bullets.map(b=>'<li>'+b+'</li>').join('')+'</ul></article>'
+  ).join('')+'</div>'
+  +'<div class="early card reveal"><h3 class="early-title">'+c.earlier.title+'</h3>'
+  +c.earlier.items.map(e=>'<div class="early-row"><span class="early-years">'+e.period+'</span><div><strong>'+e.company+'</strong>'+(e.role?' — '+e.role:'')+'<p>'+e.text+'</p></div></div>').join('')
+  +'</div>';
+
+  const tradingBody = '<div class="trade-card card reveal"><div class="trade-head">'+I.trend+'<span>'+c.sections.trading+'</span></div>'
+    +'<ul class="bullets">'+c.trading.bullets.map(b=>'<li>'+b+'</li>').join('')+'</ul>'
+    +'<div class="stack"><span class="stack-l">'+ui.stack+':</span>'+c.trading.stack.map(s=>'<span class="tag">'+s+'</span>').join('')+'</div></div>';
+
+  const eduBody = '<div class="duo reveal">'
+    +'<div class="info-card card"><div class="card-title">'+I.cap+'<span>'+c.sections.education+'</span></div>'
+    +'<p class="edu-school">'+c.education.school+'</p><p class="edu-branch">'+c.education.place+'</p>'
+    +'<p class="edu-period">'+I.cal+'<span>'+c.education.period+'</span></p></div>'
+    +'<div class="info-card card"><div class="card-title">'+I.globe+'<span>'+c.sections.languages+'</span></div>'
+    +c.languages.map(l=>'<div class="lang-row"><span class="lang-name">'+l.name+'</span><span class="lang-level">'+l.level+'</span></div>').join('')
+    +'</div></div>';
+
+  app.innerHTML = heroHTML(c)
+    + secHTML('summary','01',c.sections.summary,summaryBody)
+    + secHTML('skills','02',c.sections.skills,skillsBody)
+    + secHTML('experience','03',c.sections.experience,jobsBody)
+    + secHTML('trading','04',c.sections.trading,tradingBody)
+    + secHTML('education','05',c.sections.education,eduBody);
+
+  const footLinks = ['email','telegram','linkedin'].map(k=>{
+    const ct = CONTACTS.find(x=>x.key===k);
+    return '<a href="'+ct.href+'"'+(ct.ext?' target="_blank" rel="noopener noreferrer"':'')+' aria-label="'+c.contactLabels[k]+'" title="'+c.contactLabels[k]+'">'+I[ct.icon]+'</a>';
+  }).join('');
+  footer.innerHTML = '<div class="wrap foot-in"><p class="foot-c">'+c.footer+'</p>'
+    +'<div class="foot-links">'+footLinks+'<button type="button" class="btn" id="topBtn">'+I.up+'<span>'+ui.top+'</span></button></div></div>';
+
+  applyChrome();
+  initReveal();
+  onScroll();
+}
+function applyChrome(){
+  const ui = UI[state.lang];
+  document.querySelectorAll('[data-i18n]').forEach(el=>{el.textContent=get(ui,el.dataset.i18n)});
+  document.querySelectorAll('[data-i18n-title]').forEach(el=>{el.title=get(ui,el.dataset.i18nTitle)});
+  document.querySelectorAll('[data-i18n-aria]').forEach(el=>{el.setAttribute('aria-label',get(ui,el.dataset.i18nAria))});
+  langBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.setLang===state.lang)));
+}
+/* ---------- reveal on scroll ---------- */
+let io = null;
+function initReveal(){
+  const els = document.querySelectorAll('.reveal:not(.in)');
+  if(RM || !('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));return;}
+  if(io) io.disconnect();
+  io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
+  },{rootMargin:'0px 0px -8% 0px',threshold:.05});
+  els.forEach(e=>io.observe(e));
+}
+/* ---------- scrollspy + progress ---------- */
+function onScroll(){
+  const y = window.scrollY, hh = header.offsetHeight;
+  const doc = document.documentElement;
+  const max = Math.max(1, doc.scrollHeight - window.innerHeight);
+  progress.style.transform = 'scaleX('+Math.min(1,y/max)+')';
+  header.classList.toggle('scrolled', y>8);
+  let cur = null;
+  for(const id of SEC_IDS){
+    const el = document.getElementById(id);
+    if(el && el.getBoundingClientRect().top <= hh+90) cur = id;
+  }
+  if(window.innerHeight+y >= doc.scrollHeight-4) cur = SEC_IDS[SEC_IDS.length-1];
+  navLinks.forEach(a=>{
+    const on = a.getAttribute('href')==='#'+cur;
+    a.classList.toggle('on',on);
+    if(on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current');
+  });
+}
+let tick = false;
+function queueScroll(){if(!tick){tick=true;requestAnimationFrame(()=>{tick=false;onScroll();});}}
+window.addEventListener('scroll',queueScroll,{passive:true});
+window.addEventListener('resize',queueScroll);
+/* ---------- theme & language ---------- */
+function setTheme(t){
+  state.theme = t;
+  document.documentElement.dataset.theme = t;
+  store.set('cv-theme',t);
+  themeBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.setTheme===t)));
+  metaTheme.content = THEME_COLOR[t];
+}
+function setLang(l){
+  state.lang = l;
+  store.set('cv-lang',l);
+  render();
+}
+themeBtns.forEach(b=>b.addEventListener('click',()=>setTheme(b.dataset.setTheme)));
+langBtns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.setLang)));
+document.getElementById('printBtn').addEventListener('click',()=>window.print());
+/* ---------- delegated: copy email + back to top ---------- */
+document.addEventListener('click',e=>{
+  const cp = e.target.closest('[data-copy]');
+  if(cp){copyEmail(cp);return;}
+  if(e.target.closest('#topBtn')){window.scrollTo({top:0,behavior:RM?'auto':'smooth'});}
+});
+async function copyEmail(btn){
+  const val = btn.dataset.copy; let ok = false;
+  try{await navigator.clipboard.writeText(val);ok=true;}
+  catch(_){
+    try{
+      const ta=document.createElement('textarea');ta.value=val;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove();
+    }catch(__){}
+  }
+  const ui = UI[state.lang];
+  if(ok){
+    btn.classList.add('ok');btn.innerHTML=I.check;live.textContent=ui.copied;
+    clearTimeout(btn._t);
+    btn._t=setTimeout(()=>{btn.classList.remove('ok');btn.innerHTML=I.copy;},1600);
+  }else{live.textContent=val;}
+}
+/* ---------- init ---------- */
+setTheme(state.theme);
+setLang(state.lang);
+</script>
+</body>
+</html>
