@@ -108,7 +108,7 @@ html[data-theme="terminal"] .m-at{display:none}
 html[data-theme="terminal"] .brand-path{display:inline}
 html[data-theme="terminal"] .brand-name{display:none}
 .brand-name{font:600 14px var(--font-head);white-space:nowrap}
-.nav{display:flex;gap:14px;margin-left:6px}
+.nav{display:flex;gap:12px;margin-left:6px}
 .nav a{position:relative;font:500 12.5px var(--font-mono);letter-spacing:.02em;color:var(--muted);padding:6px 1px;transition:color .2s}
 .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--accent);transition:right .25s}
 .nav a:hover{color:var(--text)}
@@ -120,8 +120,11 @@ html[data-theme="terminal"] .brand-name{display:none}
 .seg button:hover{color:var(--text)}
 .seg button[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent)}
 .seg.lang button{width:auto;padding:0 10px;font:700 12px var(--font-mono);letter-spacing:.03em}
-.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--bg-elev);color:var(--text);padding:7px 10px;border-radius:var(--btn-r);font:600 12.5px var(--font-mono);cursor:pointer;transition:border-color .2s,color .2s,background-color .3s}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--bg-elev);color:var(--text);padding:7px 10px;border-radius:var(--btn-r);font:600 12.5px var(--font-mono);cursor:pointer;transition:border-color .2s,color .2s,background-color .3s,filter .2s,transform .18s,box-shadow .25s}
 .btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--sel-fg)}
+.btn-primary .ic{color:inherit}
+.btn-primary:hover{color:var(--sel-fg);border-color:var(--accent);filter:brightness(1.07);transform:translateY(-1px);box-shadow:var(--lift)}
 /* ============ HERO ============ */
 .hero{padding-top:46px}
 .hero>*{animation:rise .55s cubic-bezier(.2,.7,.3,1) both}
@@ -139,9 +142,12 @@ html[data-theme="terminal"] .cursor{display:inline-block}
 .chip .ic{width:14px;height:14px;color:var(--accent)}
 .contacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .contact-wrap{display:inline-flex;gap:6px}
-.contact{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--border-strong);border-radius:var(--pill-r);background:var(--bg-elev);color:var(--text);font:600 13px var(--font-mono);transition:border-color .2s,color .2s,transform .18s,box-shadow .25s,background-color .3s}
+.contact{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--border-strong);border-radius:var(--pill-r);background:var(--bg-elev);color:var(--text);font:600 13px var(--font-mono);transition:border-color .2s,color .2s,transform .18s,box-shadow .25s,background-color .3s,filter .2s}
 .contact .ic{width:15px;height:15px;color:var(--accent)}
 .contact:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px);box-shadow:var(--lift)}
+.contact-download{background:var(--accent);border-color:var(--accent);color:var(--sel-fg);font-weight:700}
+.contact-download .ic{color:inherit}
+.contact-download:hover{color:var(--sel-fg);border-color:var(--accent);filter:brightness(1.07)}
 .copy{width:36px;display:grid;place-items:center;border:1px solid var(--border-strong);border-radius:var(--pill-r);background:var(--bg-elev);color:var(--muted);cursor:pointer;transition:border-color .2s,color .2s,background-color .3s}
 .copy:hover{border-color:var(--accent);color:var(--accent)}
 .copy.ok{border-color:var(--ok);color:var(--ok)}
@@ -227,6 +233,10 @@ html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
 .nojs{margin:40px 0;padding:20px;border:1px solid var(--border);border-radius:var(--card-r);background:var(--bg-elev)}
 .nojs a{color:var(--accent);text-decoration:underline}
 /* ============ RESPONSIVE ============ */
+@media(max-width:1024px){
+  .brand-name,.brand-path{display:none!important}
+  .btn-label{display:none}
+}
 @media(max-width:920px){.nav{display:none}}
 @media(max-width:700px){.duo{grid-template-columns:1fr}.early-row{grid-template-columns:86px 1fr}}
 @media(max-width:620px){
@@ -236,7 +246,13 @@ html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
   .job{padding:16px}
   .job-when{align-items:flex-start}
   .sec{margin-top:44px}
+  .header-in{gap:12px}
+  .controls{gap:8px}
+  .seg button{width:28px}
+  .seg.lang button{padding:0 8px}
+  .btn{padding:7px 8px}
 }
+@media(max-width:380px){#printBtn{display:none}}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -245,7 +261,7 @@ html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
 /* ============ PRINT ============ */
 @media print{
   html[data-theme]{--bg:#fff;--bg-elev:#fff;--bg-inset:#fff;--text:#111;--muted:#333;--faint:#555;--accent:#1a4fd6;--accent-2:#8a5f0a;--accent-3:#0d6b4c;--ok:#0d6b4c;--border:#bbb;--border-strong:#999;--header-bg:#fff;--grain:0;--li:"•";--fs:12px;--font-body:"Inter",system-ui,sans-serif;--font-head:var(--font-body);--pill-r:4px;--card-r:6px}
-  body::before,body::after,.progress,.controls,.nav,.cursor,.copy,.top-btn,.foot-links a,.dots{display:none!important}
+  body::before,body::after,.progress,.controls,.nav,.cursor,.copy,.top-btn,.foot-links a,.dots,.contact-download{display:none!important}
   .site-header{position:static;border:none;backdrop-filter:none;box-shadow:none}
   .brand-path,.m-cli{display:none!important}
   .brand-name,.m-at{display:inline!important}
@@ -290,6 +306,7 @@ html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
         <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
         <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
       </div>
+      <a class="btn btn-primary" href="CV%20Andrew%20Teterin%20-%20TPM%20-%20UAE%20.pdf" download="CV Andrew Teterin - TPM - UAE.pdf" title="Download PDF" aria-label="Download PDF" data-i18n-title="download" data-i18n-aria="download"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg><span class="btn-label">PDF</span></a>
       <button type="button" class="btn" id="printBtn" title="Print or save as PDF" aria-label="Print or save as PDF" data-i18n-title="printT" data-i18n-aria="printT"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></button>
     </div>
   </div>
@@ -300,7 +317,7 @@ html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
     <div class="nojs">
       <p><strong>Andrew Teterin / Андрей Тетерин</strong> — Technical Program Manager · IT Delivery Manager</p>
       <p style="margin-top:8px">Enable JavaScript for the interactive version / Включите JavaScript для интерактивной версии.</p>
-      <p style="margin-top:8px"><a href="mailto:ateterin.work@gmail.com">ateterin.work@gmail.com</a> · <a href="https://t.me/TeterinAndrey">@TeterinAndrey</a> · <a href="https://www.linkedin.com/in/andrew-teterin-tpm">LinkedIn</a></p>
+      <p style="margin-top:8px"><a href="CV%20Andrew%20Teterin%20-%20TPM%20-%20UAE%20.pdf" download="CV Andrew Teterin - TPM - UAE.pdf">Download PDF / Скачать PDF</a> · <a href="mailto:ateterin.work@gmail.com">ateterin.work@gmail.com</a> · <a href="https://t.me/TeterinAndrey">@TeterinAndrey</a> · <a href="https://www.linkedin.com/in/andrew-teterin-tpm">LinkedIn</a></p>
     </div>
   </noscript>
 </main>
@@ -310,6 +327,9 @@ html[data-theme="terminal"] .pill{font-family:var(--font-mono);font-size:12.5px}
 
 <script>
 "use strict";
+/* ---------- PDF asset (repo root) ---------- */
+const PDF_HREF = 'CV%20Andrew%20Teterin%20-%20TPM%20-%20UAE%20.pdf';
+const PDF_NAME = 'CV Andrew Teterin - TPM - UAE.pdf';
 /* ---------- icons ---------- */
 const svg = p => '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>';
 const I = {
@@ -329,7 +349,8 @@ const I = {
   up: svg('<line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/>'),
   cal: svg('<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>'),
   cap: svg('<path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v5"/>'),
-  trend: svg('<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>')
+  trend: svg('<polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/>'),
+  download: svg('<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>')
 };
 /* ---------- contacts (language-neutral values) ---------- */
 const CONTACTS = [
@@ -342,11 +363,11 @@ const CONTACTS = [
 /* ---------- UI chrome strings ---------- */
 const UI = {
   en:{nav:{summary:"Summary",skills:"Skills",experience:"Experience",trading:"Trading",education:"Education"},
-      present:"Present",copy:"Copy email",copied:"Email copied",printT:"Print or save as PDF",
+      present:"Present",copy:"Copy email",copied:"Email copied",printT:"Print or save as PDF",download:"Download PDF",
       themeT:{terminal:"Terminal theme",dark:"Dark theme",light:"Light theme"},
       themeGroup:"Color theme",langGroup:"Language",sectionsNav:"Sections",top:"Back to top",stack:"Stack"},
   ru:{nav:{summary:"Профиль",skills:"Навыки",experience:"Опыт",trading:"Трейдинг",education:"Образование"},
-      present:"н. время",copy:"Скопировать email",copied:"Email скопирован",printT:"Распечатать или сохранить в PDF",
+      present:"н. время",copy:"Скопировать email",copied:"Email скопирован",printT:"Распечатать или сохранить в PDF",download:"Скачать PDF",
       themeT:{terminal:"Тема Terminal",dark:"Тёмная тема",light:"Светлая тема"},
       themeGroup:"Цветовая тема",langGroup:"Язык",sectionsNav:"Разделы",top:"Наверх",stack:"Стек"}
 };
@@ -531,7 +552,8 @@ const content = () => state.lang==='ru' ? RU : EN;
 /* ---------- render ---------- */
 function contactsHTML(c){
   const ui = UI[state.lang];
-  return CONTACTS.map(ct=>{
+  const dl = '<a class="contact contact-download" href="'+PDF_HREF+'" download="'+PDF_NAME+'" title="'+ui.download+'">'+I.download+'<span>'+ui.download+'</span></a>';
+  return dl + CONTACTS.map(ct=>{
     const a = '<a class="contact" href="'+ct.href+'"'+(ct.ext?' target="_blank" rel="noopener noreferrer"':'')+' title="'+c.contactLabels[ct.key]+'">'+I[ct.icon]+'<span>'+ct.text+'</span></a>';
     if(ct.key==='email'){
       return '<span class="contact-wrap">'+a+'<button type="button" class="copy" data-copy="ateterin.work@gmail.com" title="'+ui.copy+'" aria-label="'+ui.copy+'">'+I.copy+'</button></span>';
@@ -593,10 +615,11 @@ function render(){
     + secHTML('trading','04',c.sections.trading,tradingBody)
     + secHTML('education','05',c.sections.education,eduBody);
 
-  const footLinks = ['email','telegram','linkedin'].map(k=>{
-    const ct = CONTACTS.find(x=>x.key===k);
-    return '<a href="'+ct.href+'"'+(ct.ext?' target="_blank" rel="noopener noreferrer"':'')+' aria-label="'+c.contactLabels[k]+'" title="'+c.contactLabels[k]+'">'+I[ct.icon]+'</a>';
-  }).join('');
+  const footLinks = '<a href="'+PDF_HREF+'" download="'+PDF_NAME+'" aria-label="'+ui.download+'" title="'+ui.download+'">'+I.download+'</a>'
+    + ['email','telegram','linkedin'].map(k=>{
+      const ct = CONTACTS.find(x=>x.key===k);
+      return '<a href="'+ct.href+'"'+(ct.ext?' target="_blank" rel="noopener noreferrer"':'')+' aria-label="'+c.contactLabels[k]+'" title="'+c.contactLabels[k]+'">'+I[ct.icon]+'</a>';
+    }).join('');
   footer.innerHTML = '<div class="wrap foot-in"><p class="foot-c">'+c.footer+'</p>'
     +'<div class="foot-links">'+footLinks+'<button type="button" class="btn" id="topBtn">'+I.up+'<span>'+ui.top+'</span></button></div></div>';
 
